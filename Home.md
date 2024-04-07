@@ -1,5 +1,8 @@
 Welcome to the LoryStudyPlace wiki!
 
+
+
+大学物理、数电、模电、电子实验、通信、信号
 电子电路基础知识
 * 欧姆定律（Ohm's Law）
   V = IR
